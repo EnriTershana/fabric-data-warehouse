@@ -1,0 +1,17 @@
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.log

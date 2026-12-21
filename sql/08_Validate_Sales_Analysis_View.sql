@@ -1,0 +1,4 @@
+-- 09. VALIDATE SALES ANALYSIS VIEW
+
+SELECT TOP 10 *
+FROM dbo.vw_SalesAnalysis;

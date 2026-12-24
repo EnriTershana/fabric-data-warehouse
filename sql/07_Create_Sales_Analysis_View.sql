@@ -1,7 +1,7 @@
 
--- 08. CREATE SALES ANALYSIS VIEW
+-- 07. CREATE SALES ANALYSIS VIEW
 
-CREATE VIEW dbo.vw_SalesAnalysis AS
+CREATE OR ALTER VIEW dbo.vw_SalesAnalysis AS
 SELECT
     f.order_id,
     d.full_date,

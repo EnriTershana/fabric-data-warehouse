@@ -13,9 +13,10 @@ HAVING COUNT(*) > 1;
 -- 2. Check duplicate products
 SELECT
     product_id,
+    product_name,
     COUNT(*) AS occurrences
 FROM dbo.DimProduct
-GROUP BY product_id
+GROUP BY product_id, product_name
 HAVING COUNT(*) > 1;
 
 

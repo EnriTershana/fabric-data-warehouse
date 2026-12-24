@@ -1,5 +1,5 @@
 
--- 07. BUSINESS ANALYSIS
+-- 06. BUSINESS ANALYSIS
 
 -- 1. Sales and profit by category
 SELECT
@@ -19,7 +19,7 @@ SELECT
     d.year,
     SUM(f.sales) AS total_sales,
     SUM(f.profit) AS total_profit,
-    COUNT(DISTINCT f.order_id) AS total_orders
+    COUNT(DISTINCT CONCAT(f.order_id, '|', f.customer_key)) AS total_orders
 FROM dbo.FactSales f
 JOIN dbo.DimDate d
     ON f.date_key = d.date_key
@@ -32,7 +32,7 @@ SELECT
     l.region,
     SUM(f.sales) AS total_sales,
     SUM(f.profit) AS total_profit,
-    COUNT(DISTINCT f.order_id) AS total_orders
+    COUNT(DISTINCT CONCAT(f.order_id, '|', f.customer_key)) AS total_orders
 FROM dbo.FactSales f
 JOIN dbo.DimLocation l
     ON f.location_key = l.location_key
@@ -42,16 +42,13 @@ ORDER BY total_sales DESC;
 
 -- 4. Top 10 products by sales
 SELECT TOP 10
-    p.product_id,
     p.product_name,
     SUM(f.sales) AS total_sales,
     SUM(f.quantity) AS units_sold
 FROM dbo.FactSales f
 JOIN dbo.DimProduct p
     ON f.product_key = p.product_key
-GROUP BY
-    p.product_id,
-    p.product_name
+GROUP BY p.product_name
 ORDER BY total_sales DESC;
 
 
@@ -60,7 +57,7 @@ SELECT
     c.segment,
     SUM(f.sales) AS total_sales,
     SUM(f.profit) AS total_profit,
-    COUNT(DISTINCT f.order_id) AS total_orders
+    COUNT(DISTINCT CONCAT(f.order_id, '|', f.customer_key)) AS total_orders
 FROM dbo.FactSales f
 JOIN dbo.DimCustomer c
     ON f.customer_key = c.customer_key

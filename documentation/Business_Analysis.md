@@ -16,12 +16,14 @@ Technology generated the highest sales and profit. Office Supplies had the highe
 
 ## 3. Yearly Performance
 
+An order is counted as a unique pair of order ID and customer.
+
 | Year | Sales | Profit | Orders |
 |---|---:|---:|---:|
-| 2011 | 2,259,451.64 | 248,940.35 | 4,440 |
-| 2012 | 2,677,439.91 | 307,415.33 | 5,343 |
-| 2013 | 3,405,748.03 | 406,934.89 | 6,721 |
-| 2014 | 4,299,867.67 | 504,166.10 | 8,531 |
+| 2011 | 2,259,451.64 | 248,940.35 | 4,516 |
+| 2012 | 2,677,439.91 | 307,415.33 | 5,480 |
+| 2013 | 3,405,748.03 | 406,934.89 | 6,890 |
+| 2014 | 4,299,867.67 | 504,166.10 | 8,867 |
 
 Sales, profit, and order volume increased each year. 2014 was the strongest year.
 
@@ -35,18 +37,20 @@ Southeast Asia generated approximately 884,423.95 in sales but only 17,852.34 in
 
 The leading product by sales was:
 
-**Canon imageCLASS 2200 Advanced Copier**
+**Apple Smart Phone (Full Size)**
 
-- Sales: 61,599.83
-- Units sold: 20
+- Sales: 86,935.79
+- Units sold: 171
+
+Products are grouped by name.
 
 ## 6. Sales by Customer Segment
 
 | Segment | Sales | Profit | Orders |
 |---|---:|---:|---:|
-| Consumer | 6,507,952.31 | 749,239.24 | 13,104 |
-| Corporate | 3,824,698.96 | 441,208.16 | 7,673 |
-| Home Office | 2,309,855.98 | 277,009.27 | 4,687 |
+| Consumer | 6,507,952.31 | 749,239.24 | 13,305 |
+| Corporate | 3,824,698.96 | 441,208.16 | 7,731 |
+| Home Office | 2,309,855.98 | 277,009.27 | 4,717 |
 
 Consumer generated the largest share of sales, approximately 51.5% of total revenue.
 

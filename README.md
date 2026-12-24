@@ -68,6 +68,7 @@ Data was ingested from the original CSV file using Dataflow Gen2 and loaded into
 `dbo.stg_RawOrders`
 
 The ingestion process included:
+- Repair of garbled accented text in the CSV (for example, São Paulo) before loading
 - Data type conversion
 - Date parsing using the English (UK) locale
 - Preparation of columns for warehouse loading
@@ -82,9 +83,9 @@ The warehouse follows a Star Schema with one fact table and four dimension table
 |---|---|---:|
 | FactSales | Sales transactions and measures | 51,290 |
 | DimCustomer | Customer information | 1,590 |
-| DimProduct | Product information | 10,292 |
+| DimProduct | Product information | 10,768 |
 | DimLocation | Geographic information | 3,819 |
-| DimDate | Order date attributes | 1,430 |
+| DimDate | Order date attributes | 1,461 |
 
 The fact table connects to each dimension through surrogate keys, enabling structured analytical queries.
 

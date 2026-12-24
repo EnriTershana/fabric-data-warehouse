@@ -1,6 +1,8 @@
 
 -- 03. CREATE FACT SALES TABLE
 
+DROP TABLE IF EXISTS dbo.FactSales;
+
 CREATE TABLE dbo.FactSales AS
 SELECT
     ROW_NUMBER() OVER (ORDER BY s.row_id) AS sales_key,
@@ -23,6 +25,7 @@ INNER JOIN dbo.DimCustomer c
     ON s.customer_id = c.customer_id
 INNER JOIN dbo.DimProduct p
     ON s.product_id = p.product_id
+    AND s.product_name = p.product_name
 INNER JOIN dbo.DimLocation l
     ON s.country = l.country
     AND s.state = l.state

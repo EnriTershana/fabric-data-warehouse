@@ -7,9 +7,11 @@ The staging table `dbo.stg_RawOrders` was checked for record counts, unique iden
 | Validation | Result |
 |---|---:|
 | Total rows | 51,290 |
-| Unique orders | 25,035 |
+| Unique order IDs | 25,035 |
+| Unique order ID and customer pairs | 25,753 |
 | Unique customers | 1,590 |
-| Unique products | 10,292 |
+| Unique product IDs | 10,292 |
+| Unique product ID and name pairs | 10,768 |
 | Duplicate row IDs | 0 |
 
 ## 2. Dimension Table Validation
@@ -19,9 +21,9 @@ Each dimension table was checked for duplicate natural keys.
 | Dimension | Rows | Duplicate natural keys |
 |---|---:|---:|
 | DimCustomer | 1,590 | 0 |
-| DimProduct | 10,292 | 0 |
+| DimProduct | 10,768 | 0 |
 | DimLocation | 3,819 | 0 |
-| DimDate | 1,430 | 0 |
+| DimDate | 1,461 | 0 |
 
 ## 3. Fact Table Validation
 

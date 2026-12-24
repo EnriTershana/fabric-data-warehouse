@@ -59,7 +59,7 @@ Stores product information.
 | category | Product category |
 | sub_category | Product subcategory |
 
-**Total rows:** 10,292
+**Total rows:** 10,768
 
 ### DimLocation
 
@@ -89,7 +89,7 @@ Stores calendar attributes for order dates.
 | month_name | Month name |
 | day | Day of month |
 
-**Total rows:** 1,430
+**Total rows:** 1,461
 
 ## 4. Relationships
 
@@ -109,5 +109,5 @@ Each relationship is one-to-many, from the dimension table to FactSales.
 - Surrogate keys are generated using `ROW_NUMBER()`.
 - Natural identifiers are retained in dimension tables.
 - FactSales stores measures rather than repeating descriptive dimension attributes.
-- DimProduct uses one record per product identifier.
-- DimDate is based on distinct order dates from the source dataset.
+- DimProduct uses one record per combination of product ID and product name, because some IDs are shared by different products.
+- DimDate contains every calendar day from the first to the last order date.

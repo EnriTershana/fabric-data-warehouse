@@ -57,3 +57,19 @@ The fact table contains sales measures and foreign keys linking it to the four d
 Validation included:
 
 - Staging row counts and distinct identifiers
+- Duplicate checks on row IDs and dimension keys
+- FactSales row count and sales and profit totals compared with staging
+- Matching of every fact row to all four dimensions
+- Comparison of the sales analysis view with FactSales
+
+FactSales contains 51,290 rows, with total sales of 12,642,507.25 and total profit of 1,467,456.67. See [Data Validation](Data_Validation.md).
+
+## 7. Business Analysis
+
+SQL queries cover categories, years, regions, products, customer segments and monthly trends. See [Business Analysis](Business_Analysis.md).
+
+## 8. Current Limitations
+
+- The pipeline runs the Dataflow Gen2 ingestion only. The dimension and fact scripts are run manually.
+- The semantic model has no measures yet, and there is no Power BI report.
+- The Open Mirroring incremental update test was not verified.

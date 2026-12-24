@@ -70,6 +70,5 @@ SQL queries cover categories, years, regions, products, customer segments and mo
 
 ## 8. Current Limitations
 
-- The pipeline runs the Dataflow Gen2 ingestion only. The dimension and fact scripts are run manually.
 - The Power BI report is a single overview page with three measures.
 - The Open Mirroring incremental update test was not verified.

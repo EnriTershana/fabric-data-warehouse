@@ -132,9 +132,7 @@ A reusable SQL view, `dbo.vw_SalesAnalysis`, was also created to combine sales i
 
 ## Pipeline Orchestration
 
-A Microsoft Fabric Data Pipeline was created to orchestrate the Dataflow Gen2 ingestion process.
-
-The pipeline was successfully executed.
+A Microsoft Fabric Data Pipeline runs the Dataflow Gen2 ingestion, then rebuilds the dimension tables and FactSales using Script activities. The full pipeline ran successfully.
 
 ## Open Mirroring Demonstration
 

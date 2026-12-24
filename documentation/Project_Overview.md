@@ -71,5 +71,5 @@ SQL queries cover categories, years, regions, products, customer segments and mo
 ## 8. Current Limitations
 
 - The pipeline runs the Dataflow Gen2 ingestion only. The dimension and fact scripts are run manually.
-- The semantic model has no measures yet, and there is no Power BI report.
+- The Power BI report is a single overview page with three measures.
 - The Open Mirroring incremental update test was not verified.

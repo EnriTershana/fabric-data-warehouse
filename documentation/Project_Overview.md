@@ -33,7 +33,7 @@ A separate Open Mirroring demonstration was also explored.
 | Dataflow Gen2 | Ingest and transform raw CSV data |
 | Fabric Warehouse | Store staging and dimensional tables |
 | SQL Queries | Create, validate, and analyze warehouse data |
-| Data Pipeline | Orchestrate the ingestion process |
+| Data Pipeline | Run ingestion and rebuild the warehouse tables |
 | Direct Lake Semantic Model | Provide a model for analytical reporting |
 | Open Mirroring | Demonstrate mirrored data ingestion |
 

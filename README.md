@@ -161,6 +161,9 @@ An incremental update test was also initiated, but its successful completion was
 ### Star Schema
 ![Star Schema](screenshots/star_schema.png)
 
+### Power BI Report
+![Power BI Report](screenshots/report.png)
+
 ## Repository Structure
 
 ```text
